@@ -34,9 +34,11 @@ theme:
 
 extra_css:
   - assets/css/extra.css
+  - assets/css/field-guide.css
   
 extra_javascript:
   - assets/js/interactions.js
+  - assets/js/field-guide.js
 markdown_extensions:
   - md_in_html
   - attr_list

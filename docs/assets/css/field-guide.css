@@ -1,0 +1,33 @@
+.field-guide {padding:clamp(12px,3vw,28px);border-radius:20px;color:#183d35;background:#f3efe3}
+.field-guide h2 {color:inherit;margin:0;font:1.7rem Georgia,serif}
+.guide-world {width:min(100%,560px);aspect-ratio:1;margin:16px auto;position:relative;border-radius:50%;background:radial-gradient(ellipse at 32% 25%,#c6e9dc,#82c0bd 52%,#437d85 82%,#164954);box-shadow:inset -12px -14px 32px #1e55585e,0 8px 20px #163e3924}
+.guide-grid {position:absolute;inset:0;overflow:hidden;border-radius:inherit}
+.guide-grid::before,.guide-grid::after {content:"";position:absolute;inset:0 18%;border:1px solid #ffffff70;border-radius:50%}
+.guide-grid::after {inset:18% -12%}
+.guide-pins button {position:absolute;transform:translate(-50%,0);width:max-content;max-width:32%;min-height:44px;padding:3px 6px;border-radius:10px;color:#103930;background:#fff9e8;font:bold clamp(11px,2.3vw,15px)/1.15 system-ui;cursor:pointer;box-shadow:0 2px 6px #16403838}
+.guide-pins button::before {content:"";position:absolute;top:-5px;left:calc(50% - 5px);width:10px;height:10px;background:#975321;border:2px solid white;border-radius:50%}
+.guide-person {position:absolute;pointer-events:none;width:14%;aspect-ratio:3/4;transform:translate(-50%,-98%);filter:none}
+.guide-person span {display:block;height:100%;background:url(../images/field-guide.webp) center/contain no-repeat}
+.guide-moving span {background-image:url(../images/guide-walk.webp);background-size:400% 100%;transform:scaleX(var(--facing,1));animation:guide-stride .64s steps(4,end) infinite}
+@keyframes guide-stride {from {background-position:0% center} to {background-position:133.3333% center}}
+.guide-back {cursor:pointer;color:#17483c;text-decoration:underline;min-height:44px}
+.guide-detail a {font-weight:bold;text-decoration:underline;color:#17483c!important}
+.guide-world {background:#12334a url(../images/project-globe.webp) center/cover;isolation:isolate;box-shadow:0 6px 18px #102f3c30}
+.guide-grid {width:100%;height:100%;pointer-events:none}
+.guide-grid path {fill:none;stroke-linejoin:round}
+.guide-network path {stroke:#ffecb6;stroke-width:.25;opacity:.73}
+.guide-grid .guide-route {stroke:#ffce70;stroke-width:.85;filter:drop-shadow(0 1px 1px #34270c)}
+.guide-person {width:clamp(40px,13%,74px);transform:translate(-50%,-97%);z-index:2}
+.guide-person::before {content:"";position:absolute;bottom:1%;left:19%;width:62%;height:8%;border-radius:50%;background:#16271994;filter:blur(1px)}
+.guide-person span {position:relative}
+.guide-pins button {transform:translate(-50%,4px);max-width:32%;padding:4px;min-height:34px}
+.guide-pins img {display:block;width:clamp(36px,6vw,65px);height:clamp(22px,4vw,38px);object-fit:cover;margin:0 auto 3px;border-radius:4px}
+
+.guide-person {transform:translate(-50%,-98%)}
+.guide-person::before {left:30%;width:40%;height:4%;bottom:1%;background:#151b19aa}
+.guide-moving[data-direction="front"] span,
+.guide-moving[data-direction="back"] span {width:133.333%;margin-left:-16.666%}
+.guide-moving[data-direction="front"] span {background-image:url(../images/guide-front.webp)}
+.guide-moving[data-direction="back"] span {background-image:url(../images/guide-back.webp)}
+
+.guide-bowing span {background-image:url(../images/guide-bow.webp);background-size:400% 100%;background-position:var(--bow-position,0%) center;background-repeat:no-repeat}
