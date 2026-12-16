@@ -9,7 +9,11 @@ I believe maps save lives. Whether it's routing emergency responders to flood vi
 
 ---
 
-## FIG Young Surveyors Network: Virtual Community Surveyor Programme
+## FIG VCSP In-Country Deployment Team
+
+I currently serve on the **In-Country Deployment Team** of the FIG Young Surveyors Network’s **Volunteer Community Surveyor Programme (VCSP)**. I also took part in a virtual mapping event for rural Tanzania in November 2024.
+
+## Virtual mapping with Crowd2Map Tanzania
 
 **International Federation of Surveyors (FIG YSN) and Crowd2Map Tanzania** | *November 2024*
 
@@ -27,7 +31,11 @@ I joined a 48-hour intensive mapping session from **22 to 23 November 2024**, co
 
 ---
 
-## African Women in Space Conference (AWiSC) 2025
+## Women in Space Kenya
+
+I volunteer with **Women in Space Kenya (WiSK)** throughout the year, supporting a range of causes and community events. One example is the African Women in Space Conference in Nairobi.
+
+### African Women in Space Conference (AWiSC) 2025
 
 **Strathmore University, Nairobi** | *27 to 28 November 2025*
 
