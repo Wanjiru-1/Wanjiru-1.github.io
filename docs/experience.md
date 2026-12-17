@@ -81,9 +81,3 @@ Studied geodesy, photogrammetry, cartography, remote sensing, GIS, and cadastral
 | Data Science | scikit-learn, pandas, NumPy, Power BI, Tableau |
 | Field Surveying | GNSS / RTK, Total Station |
 | Publishing | GitHub Pages, MkDocs |
-
----
-
-## Certifications
-
-For a complete list of my professional certifications and credentials, see the [Credentials page](credentials.md).

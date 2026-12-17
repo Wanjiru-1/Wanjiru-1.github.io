@@ -16,13 +16,13 @@ A combination of academic qualifications, professional certifications, and recog
 
 </div>
 
-## Recognition and Awards
+## Awards
 
 <div class="grid cards" markdown>
 
 -   ![FIG Foundation Young Surveyor Grant 2025](<assets/ certificates/cert_fig_grant.png>)
     
-    **2025 FIG Foundation Young Surveyor Grant**
+    **2025 FIG Foundation Young Surveyor Grant Award**
     
     International Federation of Surveyors
     
@@ -160,35 +160,5 @@ A combination of academic qualifications, professional certifications, and recog
     **Applications of GIS in Conservation Mapping, Module 4**
     
     The culminating module emphasizing the visualization, communication, and dissemination of conservation data. Focuses on developing dynamic web maps, interactive dashboards, and compelling spatial narratives to effectively communicate complex biodiversity metrics to stakeholders and policymakers.
-
-</div>
-
-## Volunteer and Leadership
-
-<div class="grid cards" markdown>
-
--   ![Women in Space Kenya and African Women in GIS Mentorship Certificate](<assets/ certificates/Jecinta WISK Mentorship.png>)
-    
-    **Women in Space Kenya × African Women in GIS — 3-Track Mentorship Programme**
-    
-    Women in Space Kenya and African Women in GIS | Awarded 26 June 2026
-    
-    *Completed a collaborative mentorship programme delivered by Women in Space Kenya and African Women in GIS. Mentored by Ecospace Services, I strengthened my practical geospatial skills by building this professional portfolio and completing the Spatial Thoughts Water Resources Management project.*
-
--   ![FIG Mentorship](<assets/ certificates/cert_fig_mentorship.jpeg>)
-    
-    **FIG Mentorship Programme**
-    
-    International Federation of Surveyors | 2025
-    
-    *Participated as a Mentee in the 2025 global cohort, engaging with experienced surveying professionals to advance career development, industry knowledge, and leadership in the geospatial sector.*
-
--   ![AWiSC Volunteer](<assets/ certificates/cert_awisc_volunteer.png>)
-    
-    **African Women in Space Conference (AWiSC) 2025 Volunteer**
-    
-    Strathmore University, Nairobi | 27 to 28 November 2025
-    
-    *Volunteer at the inaugural AWiSC, organised by Women in Space Kenya, focused on space sciences, gender inclusion in Africa's space ecosystem, and the role of geospatial technology in sustainable development.*
 
 </div>

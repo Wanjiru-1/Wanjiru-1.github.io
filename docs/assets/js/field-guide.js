@@ -19,6 +19,17 @@
     [[0,15]]
   ];
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const spin = document.createElement('button');
+  spin.type = 'button';
+  spin.className = 'guide-spin';
+  function setRotation(active) {
+    world.classList.toggle('rotating', active);
+    spin.textContent = active ? 'Pause globe' : 'Rotate globe';
+  }
+  spin.onclick = () => setRotation(!world.classList.contains('rotating'));
+  reduced.addEventListener('change', () => setRotation(!reduced.matches));
+  world.after(spin);
+  setRotation(!reduced.matches);
   const route = guide.querySelector('.guide-route');
   const network = guide.querySelector('.guide-network');
   const origin = [0,-40];
@@ -154,7 +165,17 @@
     back.hidden = true;
     detail.textContent = '';
     prompt.textContent = 'Choose a category on the globe. Then choose a project to walk to it.';
-    categories.forEach((category, index) => pin(category.dataset.label, positions[index], () => showProjects(category)));
+    categories.forEach((category, index) => {
+      const name = category.firstElementChild.textContent;
+      pin(name, positions[index], () => showProjects(category));
+      const button = pins.lastElementChild;
+      button.classList.add('category-pin');
+      button.style.setProperty('--delay', index * 110 + 'ms');
+      button.setAttribute('aria-label', name);
+      const label = document.createElement('span');
+      label.textContent = name;
+      button.replaceChildren(label);
+    });
   }
 
   back.onclick = () => {

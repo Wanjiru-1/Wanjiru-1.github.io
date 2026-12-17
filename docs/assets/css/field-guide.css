@@ -1,17 +1,17 @@
-.field-guide {padding:clamp(12px,3vw,28px);border-radius:20px;color:#183d35;background:#f3efe3}
+.field-guide {padding:clamp(12px,3vw,28px);border-radius:20px;color:#073253;background:#ffffff}
 .field-guide h2 {color:inherit;margin:0;font:1.7rem Georgia,serif}
 .guide-world {width:min(100%,560px);aspect-ratio:1;margin:16px auto;position:relative;border-radius:50%;background:radial-gradient(ellipse at 32% 25%,#c6e9dc,#82c0bd 52%,#437d85 82%,#164954);box-shadow:inset -12px -14px 32px #1e55585e,0 8px 20px #163e3924}
 .guide-grid {position:absolute;inset:0;overflow:hidden;border-radius:inherit}
 .guide-grid::before,.guide-grid::after {content:"";position:absolute;inset:0 18%;border:1px solid #ffffff70;border-radius:50%}
 .guide-grid::after {inset:18% -12%}
-.guide-pins button {position:absolute;transform:translate(-50%,0);width:max-content;max-width:32%;min-height:44px;padding:3px 6px;border-radius:10px;color:#103930;background:#fff9e8;font:bold clamp(11px,2.3vw,15px)/1.15 system-ui;cursor:pointer;box-shadow:0 2px 6px #16403838}
-.guide-pins button::before {content:"";position:absolute;top:-5px;left:calc(50% - 5px);width:10px;height:10px;background:#975321;border:2px solid white;border-radius:50%}
+.guide-pins button {position:absolute;transform:translate(-50%,0);width:max-content;max-width:32%;min-height:44px;padding:3px 6px;border-radius:10px;color:#073253;background:#ffffff;font:bold clamp(11px,2.3vw,15px)/1.15 system-ui;cursor:pointer;box-shadow:0 2px 6px #16403838}
+.guide-pins button::before {content:"";position:absolute;top:-5px;left:calc(50% - 5px);width:10px;height:10px;background:#00669e;border:2px solid white;border-radius:50%}
 .guide-person {position:absolute;pointer-events:none;width:14%;aspect-ratio:3/4;transform:translate(-50%,-98%);filter:none}
 .guide-person span {display:block;height:100%;background:url(../images/field-guide.webp) center/contain no-repeat}
 .guide-moving span {background-image:url(../images/guide-walk.webp);background-size:400% 100%;transform:scaleX(var(--facing,1));animation:guide-stride .64s steps(4,end) infinite}
 @keyframes guide-stride {from {background-position:0% center} to {background-position:133.3333% center}}
-.guide-back {cursor:pointer;color:#17483c;text-decoration:underline;min-height:44px}
-.guide-detail a {font-weight:bold;text-decoration:underline;color:#17483c!important}
+.guide-back {cursor:pointer;color:#00669e;text-decoration:underline;min-height:44px}
+.guide-detail a {font-weight:bold;text-decoration:underline;color:#00669e!important}
 .guide-world {background:#12334a url(../images/project-globe.webp) center/cover;isolation:isolate;box-shadow:0 6px 18px #102f3c30}
 .guide-grid {width:100%;height:100%;pointer-events:none}
 .guide-grid path {fill:none;stroke-linejoin:round}
@@ -31,3 +31,38 @@
 .guide-moving[data-direction="back"] span {background-image:url(../images/guide-back.webp)}
 
 .guide-bowing span {background-image:url(../images/guide-bow.webp);background-size:400% 100%;background-position:var(--bow-position,0%) center;background-repeat:no-repeat}
+
+.guide-world::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:50%;
+  background:radial-gradient(circle at 38% 32%,transparent 35%,#001c3955 68%,#001328cd 100%),url(../images/earth-roll.webp) 64% center/200% 100% repeat-x;
+  animation:earth-turn 70s linear infinite paused;
+}
+.guide-world.rotating::before {animation-play-state:running}
+@keyframes earth-turn {to {background-position:center,264% center}}
+.guide-spin {cursor:pointer;color:#00669e;padding:10px 14px;border:1px solid #c2e8fb;border-radius:8px;margin-right:12px}
+
+.guide-pins .category-pin {max-width:36%;font-size:clamp(11px,1.2vw,14px);line-height:1.18;padding:6px}
+.category-pin::after {
+  content:"";
+  position:absolute;
+  top:0;
+  left:calc(50% - 19px);
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,transparent 30%,#001837ad),url(../images/earth-roll.webp) 0 center/200% 100%;
+  box-shadow:0 0 15px #8bdcff;
+  opacity:0;
+}
+@media(prefers-reduced-motion:no-preference){
+  .guide-pins .category-pin {animation:pin-light 1.35s var(--delay) both}
+  .category-pin::after {animation:pin-turn 1.15s var(--delay) both}
+  .category-pin span {animation:pin-label .35s calc(var(--delay) + .85s) both}
+  @keyframes pin-turn {0%,70%{opacity:1}100%{opacity:0;background-position:center,-200% center}}
+  @keyframes pin-light {0%,60%{background:transparent;box-shadow:none}80%{box-shadow:0 0 18px #8bdcff}}
+  @keyframes pin-label {from{opacity:0}to{opacity:1}}
+}
+.guide-pins .category-pin:is(:hover,:focus-visible) {box-shadow:0 0 14px #8bdcff}

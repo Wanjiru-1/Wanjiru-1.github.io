@@ -89,3 +89,6 @@ nav:
   - Volunteer: volunteer.md
   - Writing: writing.md
   - Credentials: credentials.md
+
+hooks:
+  - interactive_pages.py

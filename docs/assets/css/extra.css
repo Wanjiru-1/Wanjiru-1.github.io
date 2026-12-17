@@ -216,18 +216,19 @@
    SCROLL FADE-IN ANIMATIONS
    ============================================ */
 
-.md-typeset h2,
-.md-typeset .grid.cards {
-  opacity: 0;
-  transform: translateY(40px);
-  transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-              transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+@media (prefers-reduced-motion: no-preference) {
+  .section-enter {
+    animation: section-arrive 360ms ease-out backwards;
+  }
+  @keyframes section-arrive {
+    from { opacity: .65; translate: 0 8px; }
+    to { opacity: 1; translate: 0 0; }
+  }
 }
 
-.md-typeset h2.is-visible,
-.md-typeset .grid.cards.is-visible {
-  opacity: 1;
-  transform: translateY(0);
+.md-typeset :is(a, button):focus-visible {
+  outline: 3px solid var(--md-accent-fg-color);
+  outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {

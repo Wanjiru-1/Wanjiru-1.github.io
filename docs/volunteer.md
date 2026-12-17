@@ -9,11 +9,36 @@ I believe maps save lives. Whether it's routing emergency responders to flood vi
 
 ---
 
-## FIG VCSP In-Country Deployment Team
+## Current volunteer roles
 
-I currently serve on the **In-Country Deployment Team** of the FIG Young Surveyors Network’s **Volunteer Community Surveyor Programme (VCSP)**. I also took part in a virtual mapping event for rural Tanzania in November 2024.
+- **FIG VCSP** — In-country volunteer, In-Country Deployment Team · November 2026–present
+- **UN Mappers** — Community mapping contributor · April 2026–present
+- **Women in Space Kenya (WiSK)** — Year-round volunteer supporting community events · 2025–present
+- **OpenStreetMap Kenya** — Community mapping contributor · 2024–present
 
-## Virtual mapping with Crowd2Map Tanzania
+## Kenya Space Innovation and Investment Forum (KSIIF 2025)
+
+**9–10 December 2025**
+
+I volunteered at the forum through Women in Space Kenya and the Kenya Space Agency. At the European Space Agency booth, I spoke with visitors about how satellite data can help solve problems on the ground.
+
+[Read my forum reflections on LinkedIn](https://lnkd.in/p/dMNTRi-7)
+
+---
+
+## African Women in Space Conference (AWiSC) 2025
+
+**Strathmore University, Nairobi** | *27 to 28 November 2025*
+
+I served as a volunteer at the inaugural **African Women in Space Conference (AWiSC)**, organised by Women in Space Kenya. The conference brought together women across Africa working in space sciences, geospatial technology, and policy, with a focus on gender inclusion in Africa's growing space ecosystem.
+
+Volunteering at AWiSC connected me to a wider community of women advancing space and geospatial work on the continent, and reinforced my interest in how location-based science supports sustainable development.
+[Read my 2025 conference reflection on LinkedIn](https://lnkd.in/p/dH9dKQTy)
+
+
+---
+
+## FIG Young Surveyors Network: Volunteer Community Surveyor Programme
 
 **International Federation of Surveyors (FIG YSN) and Crowd2Map Tanzania** | *November 2024*
 
@@ -28,58 +53,38 @@ I joined a 48-hour intensive mapping session from **22 to 23 November 2024**, co
 * Virtual remote mapping of rural Tanzanian communities using OpenStreetMap
 * Placing villages, roads, and landmarks on the map so health workers and NGOs can locate and reach at-risk girls
 * Collaboration with global volunteers and the Crowd2Map Tanzania team over 48 hours
+[Read my 2024 Tanzania mapping reflection on LinkedIn](https://lnkd.in/p/d6ysxNSS)
+
 
 ---
 
-## Women in Space Kenya
-
-I volunteer with **Women in Space Kenya (WiSK)** throughout the year, supporting a range of causes and community events. One example is the African Women in Space Conference in Nairobi.
-
-### African Women in Space Conference (AWiSC) 2025
-
-**Strathmore University, Nairobi** | *27 to 28 November 2025*
-
-I served as a volunteer at the inaugural **African Women in Space Conference (AWiSC)**, organised by Women in Space Kenya. The conference brought together women across Africa working in space sciences, geospatial technology, and policy, with a focus on gender inclusion in Africa's growing space ecosystem.
-
-Volunteering at AWiSC connected me to a wider community of women advancing space and geospatial work on the continent, and reinforced my interest in how location-based science supports sustainable development.
-
----
-
-## FIG Young Surveyors Network: Mentorship Programme
-
-**International Federation of Surveyors** | *[year of participation, please confirm]*
-
-Active participant in the FIG Young Surveyors Network mentorship programme, connecting emerging surveyors with established professionals across the global FIG community.
-
----
-
-## Recognition
+## Mentorship and Leadership
 
 <div class="grid cards" markdown>
 
--   ![FIG Foundation Young Surveyor Grant 2025](../assets/%20certificates/cert_fig_grant.png)
+-   ![Women in Space Kenya and African Women in GIS Mentorship Certificate](<assets/ certificates/Jecinta WISK Mentorship.png>)
 
-    **2025 FIG Foundation Young Surveyor Grant**
+    **Women in Space Kenya × African Women in GIS — 3-Track Mentorship Programme**
 
-    International Federation of Surveyors
+    Women in Space Kenya and African Women in GIS | Awarded 26 June 2026
 
-    *Awarded globally to outstanding emerging professionals, recognised at 4YSAM, Mombasa.*
+    *Completed a collaborative mentorship programme delivered by Women in Space Kenya and African Women in GIS. Mentored by Ecospace Services, I strengthened my practical geospatial skills by building this professional portfolio and completing the Spatial Thoughts Water Resources Management project.*
 
--   ![AWiSC Volunteer Certificate](../assets/%20certificates/cert_awisc_volunteer.png)
+-   ![FIG Mentorship](<assets/ certificates/cert_fig_mentorship.jpeg>)
 
-    **AWiSC Volunteer Certificate**
+    **FIG Mentorship Programme**
 
-    Women in Space Kenya | 2025
+    International Federation of Surveyors | 2025
 
-    *Recognised contribution to the inaugural African Women in Space Conference.*
+    *Participated as a Mentee in the 2025 global cohort, engaging with experienced surveying professionals to advance career development, industry knowledge, and leadership in the geospatial sector.*
 
--   ![FIG Mentorship Certificate](../assets/%20certificates/cert_fig_mentorship.jpeg)
+-   ![AWiSC Volunteer](<assets/ certificates/cert_awisc_volunteer.png>)
 
-    **FIG Mentorship Certificate**
+    **African Women in Space Conference (AWiSC) 2025 Volunteer**
 
-    International Federation of Surveyors
+    Strathmore University, Nairobi | 27 to 28 November 2025
 
-    *Recognition for participation in the FIG Young Surveyors Network mentorship programme.*
+    *Volunteer at the inaugural AWiSC, organised by Women in Space Kenya, focused on space sciences, gender inclusion in Africa's space ecosystem, and the role of geospatial technology in sustainable development.*
 
 </div>
 
