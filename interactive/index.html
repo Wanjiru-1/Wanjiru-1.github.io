@@ -119,19 +119,32 @@ h1 .typed::after{content:"";border-right:2px solid #0ea5e9}
 @media(max-width:900px){nav a,footer a{padding:10px;font-size:14px}.point span{font-size:11px;padding:5px;gap:3px}.point svg{width:16px}}
 @media(max-width:730px){.intro{display:block}.intro>div:first-child{padding-bottom:0}.compass{width:83%;margin:122px auto 0}.intro h1{font-size:clamp(37px,10vw,52px)}nav{gap:7px}footer a{max-width:100%;overflow-wrap:anywhere}.journey .actions{gap:6px}}
 @media(prefers-reduced-motion:reduce){.dial,.point span{animation:none}.point span{transform:rotate(calc(-1 * var(--angle)))}.spin{display:none}}
-.professional{color:#005f91;font-size:clamp(18px,1.95vw,23px);line-height:1.32;letter-spacing:-.025em}
-.professional strong{display:inline-block}.professional span{color:#0b87c0}
-.specialties{font-size:clamp(15px,1.35vw,17px);font-weight:550;margin-top:7px}
-@media(max-width:960px){.professional strong{display:block}.professional span{display:none}}
+.journey{padding-top:44px}
+.intro>div:first-child{padding-left:78px}
+.professional strong{font-size:clamp(22px,2.25vw,29px);line-height:1.15;display:block;width:fit-content;position:relative;padding:12px 0;color:#07557d;letter-spacing:-.035em}
+.professional strong:after{content:"";position:absolute;bottom:5px;left:0;width:100%;height:3px;background:#0ea5e9;transform-origin:left;transform:scaleX(0)}
+.professional .active{color:#006899;text-shadow:0 0 18px #7dd3fc99}
+.professional .active:after{transform:scaleX(1)}
+.specialties{font-weight:550;margin:10px 0 2px;font-size:16px}
+.intro h1{font-size:clamp(35px,4.85vw,65px);line-height:1.05;text-wrap:balance}
+@media(prefers-reduced-motion:no-preference){
+.professional strong:after{transition:transform .55s}
+.professional .active{animation:role-in .45s ease-out}
+@keyframes role-in{from{transform:translateX(-6px);opacity:.65}}
+
+}
+@media(max-width:730px){.intro>div:first-child{padding-left:58px}.journey{padding-top:26px}.professional strong{font-size:clamp(18px,5vw,22px)}.specialties{font-size:14px}}
 </style></head><body>
-<header><a class="brand" href="index.html"><strong><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></svg> Jecinta Wanjiru | Portfolio</strong></a><nav aria-label="Main"><a href="projects/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></svg>Projects</a><a href="experience/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>Experience</a><a href="skills/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg>Skills</a><a href="publications/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21h8"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg>Publications</a><a href="volunteer/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95"/><path d="m2 15 6 6"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91"/></svg>Volunteer</a><a href="credentials/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>Credentials</a><a href="#contact"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>Contact</a></nav></header>
+<header><a class="brand" href="index.html"><strong><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></svg> Jecinta Wanjiru | Portfolio</strong></a><nav aria-label="Main"><a href="index.html" aria-current="page"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 3l9 7v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z"/></svg>Home</a><a href="projects/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></svg>Projects</a><a href="experience/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>Experience</a><a href="skills/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg>Skills</a><a href="publications/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 21h8"/><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/></svg>Publications</a><a href="volunteer/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95"/><path d="m2 15 6 6"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91"/></svg>Volunteer</a><a href="credentials/index.html"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg>Credentials</a><a href="#contact"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>Contact</a></nav></header>
 <main>
 <section class="journey">
-<div class="intro"><div><div class="professional"><strong>Volunteer Mapper</strong><span aria-hidden="true"> | </span><strong>Geospatial Data Analyst</strong></div><div class="specialties">GIS · Remote Sensing · AI &amp; Machine Learning</div><small>Nairobi, Kenya</small><h1>Mapping a more equitable future</h1></div>
+<div class="intro"><div><div class="professional"><strong>Volunteer Mapper</strong><strong>Geospatial Data Analyst</strong><strong>Climate Change &amp; Resilience</strong><strong>AI Automation</strong></div><div class="specialties">GIS · Remote sensing · Machine learning</div><small>Nairobi, Kenya</small><h1>Mapping a more equitable future</h1></div>
 <div class="compass"><img class="portrait" src="assets/images/jecinta_headshot.jpeg" alt="Jecinta Wanjiru"><div class="dial"><a href="projects/kenya-health-census-assistant/index.html" class="point" style="--angle:0deg"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M9 13a4.5 4.5 0 0 0 3-4"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M12 13h4"/><path d="M12 18h6a2 2 0 0 1 2 2v1"/><path d="M12 8h8"/><path d="M16 8V5a2 2 0 0 1 2-2"/><circle cx="16" cy="13" r=".5"/><circle cx="18" cy="3" r=".5"/><circle cx="20" cy="21" r=".5"/><circle cx="20" cy="8" r=".5"/></svg>AI</span></a><a href="projects/kenya-maize-forecasting/index.html" class="point" style="--angle:90deg"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7"/></svg>ML</span></a><a href="projects/geospatial-earth-observation/index.html" class="point" style="--angle:180deg"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8c0 3.613-3.869 7.429-5.393 8.795a1 1 0 0 1-1.214 0C9.87 15.429 6 11.613 6 8a6 6 0 0 1 12 0"/><circle cx="12" cy="8" r="2"/><path d="M8.714 14h-3.71a1 1 0 0 0-.948.683l-2.004 6A1 1 0 0 0 3 22h18a1 1 0 0 0 .948-1.316l-2-6a1 1 0 0 0-.949-.684h-3.712"/></svg>GIS</span></a><a href="#volunteer" class="point" style="--angle:270deg"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95"/><path d="m2 15 6 6"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91"/></svg>Volunteer</span></a></div></div></div>
-<div class="story"><strong>Mapping for community outreach</strong>
-<p>In rural Tanzania, I mapped roads and villages with Crowd2Map so outreach teams could find girls at risk of female genital mutilation. I volunteer with Women in Space Kenya and serve as an in-country volunteer with FIG VCSP. I also contribute to community mapping with UN Mappers and OpenStreetMap Kenya.</p>
-<p>I’m interested in how climate change affects livelihoods, from the vegetation we see in satellite images to the price of food. I use machine learning to <a href="projects/kenya-maize-forecasting/index.html">forecast maize prices</a> in Kenya. I also <a href="projects/kenya-health-census-assistant/index.html">evaluate AI answers</a> by checking whether the evidence in Kenya’s health facility census supports each claim.</p>
+<div class="story"><strong>What does a greener map leave out?</strong>
+<p>I’m Jecinta Wanjiru, a volunteer mapper and geospatial data analyst based in Nairobi. I trained in surveying at the Technical University of Kenya, where my final-year research took me from measuring land to asking what happens to the people who depend on it.</p>
+<p>In <a href="projects/nakuru-ndvi/index.html">Nakuru County</a>, I compared satellite images from the drought of 2022 and the floods of 2024. More land appeared green in 2024. But a satellite image couldn’t tell me whether a farmer could still get a harvest to market.</p>
+<p>That gap is why I’m interested in climate change and who gets to shape the response. In Nairobi, I built an <a href="projects/nairobi-flood-hotspots/index.html">interactive flood map</a> so residents can explore where flooding has been reported and why some neighbourhoods are more exposed.</p>
+<p>As a volunteer with UN Mappers and OpenStreetMap Kenya, I help fill in missing roads and settlements. Those details matter when someone needs to plan a route around a flooded road. I want communities to be able to see their own risks on a map and use it to argue for what they need.</p>
 <a href="#volunteer">Explore my volunteer work ↓</a></div>
 <div class="actions"><a class="tour" href="projects/index.html"><img src="assets/images/project-globe.webp" alt=""> Explore my projects with me →</a><a href="assets/Jecinta_Wanjiru_CV.pdf">View CV</a><button class="spin" aria-pressed="false">Pause compass</button><button class="replay">Replay route</button></div>
 <svg class="route" aria-hidden="true"><path/><path class="traced"/><circle r="6"/><circle r="7"/><circle r="7"/></svg>
@@ -279,16 +292,23 @@ function journey(play) {
   const x = photo.x+photo.w/2, y = photo.y+photo.h/2, r = photo.w/2+14;
   const start = title.y+title.h+(photo.y > title.y+title.h ? 78 : 98), lane = story.x, stop = story.y+14, end = button.y+button.h/2;
   const mobile = photo.y > title.y+title.h;
+  const roleBoxes = roles.map((_,i)=>bounds(`.professional strong:nth-child(${i+1})`));
+  const rail = mobile ? 23 : 31;
+  const firstY = roleBoxes[0].y+roleBoxes[0].h-2;
+
+  const titleY = title.y+title.h/2;
+  const prefix = `M ${rail} ${firstY} V ${start}`;
+  const checkpoints = [...roleBoxes.map(box=>box.y+box.h-2-firstY), titleY-firstY];
   const toPortrait = mobile
     ? `H ${x-12} Q ${x} ${start} ${x} ${y-r}`
     : `H ${x-r-16} Q ${x-r} ${start} ${x-r} ${start-16} V ${y} A ${r} ${r} 0 0 1 ${x} ${y-r}`;
-  road.setAttribute('d', `M 20 ${start} ${toPortrait}`);
+  road.setAttribute('d', `${prefix} ${toPortrait}`);
   const portraitStop = road.getTotalLength();
   const approach = toPortrait + (mobile
     ? ` A ${r} ${r} 0 1 1 ${x-r} ${y}`
     : ` A ${r} ${r} 0 0 1 ${x} ${y+r}`);
   const exit = mobile ? `Q ${x-r} ${y+r} ${lane} ${y+r+12}` : `H ${lane+18} Q ${lane} ${y+r} ${lane} ${y+r+18}`;
-  const first = `M 20 ${start} ${approach} ${exit} V ${stop}`;
+  const first = `${prefix} ${approach} ${exit} V ${stop}`;
   road.setAttribute('d', first);
   const pauseAt = road.getTotalLength();
   const path = first + ` V ${end-12} Q ${lane} ${end} ${lane+12} ${end} H ${button.x-4}`;
@@ -306,7 +326,7 @@ function journey(play) {
   trace.style.strokeDasharray = road.getTotalLength();
   const routeSvg = hero.querySelector('.route');
   routeSvg.querySelectorAll('circle').forEach(dot=>dot.remove());
-  [0,portraitStop,pauseAt,...stops].forEach(distance=>{
+  [...checkpoints,portraitStop,pauseAt,...stops].forEach(distance=>{
     const circle = document.createElementNS('http://www.w3.org/2000/svg','circle');
     circle.setAttribute('r',7);
     circle.style.fill='#d4252e';
@@ -316,23 +336,44 @@ function journey(play) {
     circle.setAttribute('cy',point.y);
   });
   const begin = performance.now();
+  const typingStart = 650 + roles.length*1050 + checkpoints[roles.length]/.16;
   function draw(now) {
     const elapsed = now-begin;
-    let remaining = Math.max(0, elapsed - 1000);
+    let remaining = Math.max(0, elapsed - 650);
+    let tool = -1, phase = 0;
     let distance = length;
     let bow = null;
     let finished = true;
     if (play && !reduced.matches) {
-      for (const marker of [portraitStop, pauseAt, length]) {
+      for (const [i,marker] of [...checkpoints,portraitStop,pauseAt,length].entries()) {
         const arrival = marker / .16;
-        if (remaining < arrival + 1100) {
-          finished = false;
-          distance = Math.min(marker, remaining * .16);
-          if (remaining >= arrival) bow = (remaining - arrival) / 1100;
+        const hold = i<roles.length ? 1050 : i===roles.length ? tagline.length*56+400 : 1100;
+        if (remaining < arrival + hold) {
+          finished=false;
+          distance=Math.min(marker,remaining*.16);
+          if(remaining>=arrival && elapsed>=650){
+            phase=(remaining-arrival)/hold;
+            if(i<roles.length) tool=i;
+            else bow=phase;
+          }
           break;
         }
-        remaining -= 1100;
+        remaining-=hold;
       }
+    }
+    roles.forEach((role,i)=>role.classList.toggle('active',tool===i));
+    const count = finished ? tagline.length : Math.max(0, Math.floor((elapsed-typingStart)/56));
+    if(count >= tagline.length){
+      if(typed.isConnected) headline.replaceChildren(tagline);
+    }else{
+      if(!typed.isConnected) headline.replaceChildren(reserve,typed);
+      typed.hidden = elapsed < typingStart;
+      if(typed.textContent.length !== count) typed.textContent = tagline.slice(0,count);
+    }
+    walker.classList.toggle('working',tool>=0);
+    if(tool>=0){
+      walker.style.setProperty('--tool-y',tool%2===0?'100%':'0%');
+      walker.style.setProperty('--tool-x',tool===2 ? (phase<.45?'0%':'33.3333%') : (phase<.45?'66.6667%':'100%'));
     }
     const point = road.getPointAtLength(distance);
     const next = road.getPointAtLength(distance+1);
@@ -340,7 +381,7 @@ function journey(play) {
     walker.style.top = point.y+'px';
     trace.style.strokeDashoffset = road.getTotalLength()-distance;
     const vertical = Math.abs(next.y-point.y)>Math.abs(next.x-point.x);
-    const waving = elapsed<1000 && distance<length;
+    const waving = elapsed<650 && distance<length;
     const still = finished;
     const sprite = bow !== null ? 'guide-bow' : waving ? 'hello' : still ? 'field-guide' : vertical ? (next.y>point.y?'guide-front':'guide-back') : 'guide-walk';
     const pose = bow !== null ? Math.round(3*Math.sin(Math.PI*bow)**2) : waving ? [0,1,2,1][Math.floor(elapsed/140)%4] : Math.floor(distance/14)%4;
@@ -364,24 +405,14 @@ spin.onclick = () => {
 };
 const headline = document.querySelector('h1');
 const tagline = headline.textContent;
-if (!reduced.matches) {
-  headline.setAttribute('aria-label',tagline);
-  const reserve = document.createElement('span');
-  reserve.style.visibility = 'hidden';
-  reserve.textContent = tagline;
-  const typed = document.createElement('span');
-  typed.className = 'typed';
-  typed.setAttribute('aria-hidden','true');
-  headline.replaceChildren(reserve,typed);
-  let count = 0;
-  const timer = setInterval(()=>{
-    typed.textContent = tagline.slice(0,++count);
-    if(count===tagline.length || reduced.matches){
-      clearInterval(timer);
-      headline.textContent = tagline;
-    }
-  },50);
-}
+headline.setAttribute('aria-label',tagline);
+const reserve = document.createElement('span');
+reserve.style.visibility = 'hidden';
+reserve.textContent = tagline;
+const typed = document.createElement('span');
+typed.className = 'typed';
+typed.setAttribute('aria-hidden','true');
+const roles = [...hero.querySelectorAll('.professional strong')];
 journey(true);
 const layoutWatch = new ResizeObserver(()=>{
   if (!following) return;
