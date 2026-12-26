@@ -2,6 +2,10 @@
 
 A combination of academic qualifications, professional certifications, and recognition for service and leadership in the geospatial community.
 
+## Professional Membership
+
+**Institution of Surveyors of Kenya (ISK)** — Student Member
+
 ## Academic Qualifications
 
 <div class="grid cards" markdown>
